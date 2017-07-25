@@ -1,0 +1,1 @@
+Dúvidas abra uma [![GitHub issues](https://img.shields.io/github/issues/AutomacaoNet/MotorTributarioNet.svg)](https://github.com/AutomacaoNet/MotorTributarioNet/issues)
