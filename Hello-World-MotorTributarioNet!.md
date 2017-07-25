@@ -34,14 +34,19 @@ namespace TestCalculosTributarios.Entidade
     }
 }
 `
+
 Ate aqui temos todos os atributos da interface ITributavel.
 
 Agora vamos brincar? 
 
 1 - Instanciar um Produto
+
 2 - Instanciar FacadeCalculadoraTributacao passando como argumento no construtor o Produto (ITributavel)
+
 3 - Basta chamar o método equivalente para calculo no nosso exemplo usamos o ICMS
+
 4 - Verifique o resultado hehe
+
 `
 var produto = new Produto
 {
