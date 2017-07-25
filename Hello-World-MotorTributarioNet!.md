@@ -1,4 +1,4 @@
-Para iniciarmos com a lib basta importamos a mesma para o nosso projeto através do nuget.
+Para iniciarmos com a lib basta importamos a mesma para o nosso projeto através do [![Nuget count](http://img.shields.io/nuget/v/MotorTributarioNet.svg)](https://www.nuget.org/packages/MotorTributarioNet/).
 
 Apos importarmos ela pelo nuget, podemos implementar a interface ITributavel
 
