@@ -4,7 +4,8 @@ Apos importarmos ela pelo nuget, podemos implementar a interface ITributavel
 
 Vamos implementar ela num Produto.
 
-`using MotorTributarioNet.Impostos
+```
+using MotorTributarioNet.Impostos
 
 namespace TestCalculosTributarios.Entidade
 {
@@ -32,8 +33,9 @@ namespace TestCalculosTributarios.Entidade
         public decimal PercentualPis { get; set; }
         public decimal PercentualReducaoSt { get; set; }
     }
-}
-`
+} 
+```
+
 
 Ate aqui temos todos os atributos da interface ITributavel.
 
@@ -47,7 +49,7 @@ Agora vamos brincar?
 
 4 - Verifique o resultado hehe
 
-`
+```
 var produto = new Produto
 {
 
@@ -64,7 +66,7 @@ var resultadoCalculoIcms = facade.CalculaIcms();
 var baseCalculo = resultadoCalculoIcms.BaseCalculo; // Base de calculo = 1000.00m
 var valor = resultadoCalculoIcms.Valor; // valor = 170.00m
 
-`
+```
 
 Bem simples ne?
 Quer ver um exemplo? Visite o teste [CalculoIcmsTest](https://github.com/AutomacaoNet/MotorTributarioNet/blob/master/src/TestMotorTributarioNet/CalculoIcmsTest.cs)
