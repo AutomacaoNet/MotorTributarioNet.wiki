@@ -12,7 +12,7 @@ namespace TestCalculosTributarios.Entidade
 
     public class Produto : ITributavel
     {
-        
+        public MotorTributarioNet.Flags.Cst Cst { get; set; }
         public decimal ValorProduto { get; set; }
         public decimal Frete { get; set; }
         public decimal Seguro { get; set; }
@@ -43,11 +43,9 @@ Agora vamos brincar?
 
 1 - Instanciar um Produto
 
-2 - Instanciar FacadeCalculadoraTributacao passando como argumento no construtor o Produto (ITributavel)
+2 - Instanciar Csosn equivalente no nosso exemplo é Csosn101 passando como argumento no método Calcula o Produto (ITributavel)
 
-3 - Basta chamar o método equivalente para calculo no nosso exemplo usamos o ICMS
-
-4 - Verifique o resultado hehe
+3 - Verifique o resultado hehe
 
 ```
 var produto = new Produto
