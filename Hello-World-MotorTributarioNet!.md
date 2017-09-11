@@ -52,21 +52,19 @@ Agora vamos brincar?
 ```
 var produto = new Produto
 {
-
-    PercentualIcms = 17.00m,
+    QuantidadeProduto = 1.000m,
     ValorProduto = 1000.00m,
-    QuantidadeProduto = 1.000m
-
+    PercentualCredito = 17.00m 
 };
 
-var facade = new FacadeCalculadoraTributacao(produto);
+var csosn101 = new Csosn101();
 
-var resultadoCalculoIcms = facade.CalculaIcms();
+csosn101.Calcula(produto);
 
-var baseCalculo = resultadoCalculoIcms.BaseCalculo; // Base de calculo = 1000.00m
-var valor = resultadoCalculoIcms.Valor; // valor = 170.00m
+Assert.AreEqual(170.00m, csosn101.ValorCredito);
+Assert.AreEqual(17.00m, csosn101.PercentualCredito);
 
 ```
 
 Bem simples ne?
-Quer ver um exemplo? Visite o teste [CalculoIcmsTest](https://github.com/AutomacaoNet/MotorTributarioNet/blob/master/src/TestMotorTributarioNet/CalculoIcmsTest.cs)
+Quer ver um exemplo? Visite o teste [Csosn101Test](https://github.com/AutomacaoNet/MotorTributarioNet/blob/master/src/TestMotorTributarioNet/Csosn/Csosn101Test.cs)
